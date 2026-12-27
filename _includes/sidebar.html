@@ -1,0 +1,12 @@
+<aside class="sidebar">
+  {% if site.author.avatar %}
+    <img class="avatar" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name }}">
+  {% endif %}
+  <h2>{{ site.author.name }}</h2>
+  {% if site.author.bio %}<p>{{ site.author.bio }}</p>{% endif %}
+  {% if site.author.location %}<p class="muted">{{ site.author.location }}</p>{% endif %}
+  <div class="sidebar-links">
+    {% if site.author.email %}<a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
+    {% for link in site.author.links %}<a href="{{ link.url }}" rel="me">{{ link.label }}</a>{% endfor %}
+  </div>
+</aside>

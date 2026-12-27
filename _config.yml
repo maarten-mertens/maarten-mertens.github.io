@@ -1,0 +1,48 @@
+title: "Your Name"
+description: "Personal website and academic portfolio"
+url: "https://your-username.github.io"
+baseurl: ""
+lang: en
+timezone: Europe/Brussels
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
+sass:
+  sass_dir: _sass
+  style: compressed
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+author:
+  name: "Your Name"
+  bio: "Researcher, writer, and curious mind."
+  avatar: "/assets/images/profile.svg"
+  email: "hello@example.com"
+  location: "Belgium"
+  links:
+    - label: GitHub
+      url: "https://github.com/your-username"
+    - label: LinkedIn
+      url: "https://www.linkedin.com/"
+accent_color: "#8b5cf6"
+show_sidebar: true
+show_excerpt: true
+navigation:
+  - title: Home
+    url: /
+  - title: About
+    url: /about/
+  - title: Publications
+    url: /publications/
+  - title: Projects
+    url: /projects/
+  - title: Blog
+    url: /blog/
+  - title: CV
+    url: /cv/
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - vendor

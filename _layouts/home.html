@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<header class="page-header">
+  <p class="eyebrow">PERSONAL WEBSITE</p>
+  <h1>{{ site.author.name | default: site.title }}</h1>
+  <p class="lead">{{ site.description }}</p>
+</header>
+<div class="prose">{{ content }}</div>
+<section class="recent-posts">
+  <div class="section-heading">
+    <h2>Latest writing</h2>
+    <a href="{{ '/blog/' | relative_url }}">All posts →</a>
+  </div>
+  {% for post in site.posts limit:3 %}
+    <article class="post-preview">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %B %Y" }}</time>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      {% if site.show_excerpt %}<p>{{ post.excerpt | strip_html | truncate: 180 }}</p>{% endif %}
+    </article>
+  {% else %}
+    <p class="muted">Your posts will appear here when you publish them.</p>
+  {% endfor %}
+</section>
