@@ -4,10 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="{{ site.accent_color | default: '#8b5cf6' }}">
+    <script>(function(){try{var t=localStorage.getItem("academic-inspired-theme");if(t){document.documentElement.dataset.theme=t;}else if(window.matchMedia("(prefers-color-scheme: dark)").matches){document.documentElement.dataset.theme="dark";}}catch(e){}})();</script>
     <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
     {% seo %}
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
     <style>:root { --accent: {{ site.accent_color | default: '#8b5cf6' }}; }</style>
+    <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
     {% feed_meta %}
   </head>
   <body>

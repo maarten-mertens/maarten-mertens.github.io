@@ -8,6 +8,9 @@ A lightweight, original Jekyll site starter inspired by the clean, typography-fo
 - Blog, About, Publications, Projects, and CV starter pages
 - YAML data files for publications and projects
 - Configurable accent colour, profile, navigation, and social links
+- Light/dark mode toggle with saved preference and system-theme detection
+- Instant client-side filtering of blog posts by title, excerpt, and categories
+- Refined typography, subtle entrance/hover motion, and reduced-motion support
 - Jekyll SEO, RSS feed, and sitemap plugins supported by GitHub Pages
 
 ## Configure
@@ -45,6 +48,7 @@ GitHub Pages supports Jekyll themes and a defined set of plugins. This starter u
 - Publications: `_data/publications.yml`
 - Projects: `_data/projects.yml`
 - Styles: `assets/css/main.scss` and `_sass/_theme.scss`
+- Behaviour: `assets/js/site.js` (theme toggle and blog search)
 
 ## License
 The starter code in this repository is provided under the MIT License. The design is independently implemented and draws general inspiration from the referenced theme.

@@ -5,14 +5,21 @@ layout: default
   <h1>{{ page.title }}</h1>
   {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
 </header>
-<div class="post-list">
+<div class="search-box" role="search">
+  <label for="post-search">Search articles</label>
+  <input id="post-search" type="search" placeholder="Search by title or content…" autocomplete="off">
+  <p class="search-status muted" aria-live="polite"></p>
+</div>
+<div class="post-list" id="post-list">
   {% for post in site.posts %}
-    <article class="post-preview">
+    <article class="post-preview" data-search="{{ post.title | strip_html | escape }} {{ post.excerpt | strip_html | escape }} {{ post.categories | join: ' ' | escape }}">
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %B %Y" }}</time>
       <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
       {% if site.show_excerpt %}<p>{{ post.excerpt | strip_html | truncate: 220 }}</p>{% endif %}
+      {% if post.categories.size > 0 %}<p class="post-categories">{{ post.categories | join: " · " }}</p>{% endif %}
     </article>
   {% else %}
     <p class="muted">No posts yet. Add your first article in the <code>_posts</code> folder.</p>
   {% endfor %}
+  <p class="search-empty muted" hidden>No articles match your search.</p>
 </div>
