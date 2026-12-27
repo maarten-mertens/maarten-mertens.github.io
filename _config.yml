@@ -1,6 +1,6 @@
-title: "Your Name"
-description: "Personal website and academic portfolio"
-url: "https://your-username.github.io"
+title: "My website"
+description: "Personal website and portfolio"
+url: "https://maarten-mertens.github.io"
 baseurl: ""
 lang: en
 timezone: Europe/Brussels
@@ -14,7 +14,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 author:
-  name: "Your Name"
+  name: "Maarten Mertens"
   bio: "Researcher, writer, and curious mind."
   avatar: "/assets/images/profile.svg"
   email: "hello@example.com"
